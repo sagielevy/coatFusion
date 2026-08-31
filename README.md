@@ -9,13 +9,13 @@ This repository contains the official codebase for the CoatFusion paper. It incl
 
 ## Downloading Assets & Datasets
 
-To keep this repository lightweight, all heavy assets and datasets are hosted on Hugging Face at [ANONYMIZED_LINK](#).
+To keep this repository lightweight, all heavy assets and datasets are hosted on Hugging Face at [coatfusion-assets](https://huggingface.co/datasets/coatfusion/coat-fusion-assets-anonymous).
 
 This includes:
 - **Training dataset:** `coating_dataset_Training/`
 - **Benchmarking dataset:** `coating_dataset_Benchmark/`
-- **Generator assets:** `Models/`, `HDRIs/`, Blender files, etc.
-- **Pretrained Weights:** Our trained LoRA weights and material embeddings are available in [`model_weights/checkpoint-35000`](#). You can see an example of how to use them for inference in `material_coating_training/inference_flux_fill_interactive.ipynb`.
+- **Generator assets:** `coating_dataset_generator/Models/`, `coating_dataset_generator/HDRIs/`, Blender files, etc.
+- **Pretrained Weights:** Our trained LoRA weights and material embeddings are available in [`model_weights/checkpoint-35000`](https://huggingface.co/datasets/coatfusion/coat-fusion-assets-anonymous/tree/main/model_weights/checkpoint-35000). You can see an example of how to use them for inference in `material_coating_training/inference_flux_fill_interactive.ipynb`.
 
 ### Automatic Download (Recommended)
 You can easily download the required assets directly into the correct folders using the `huggingface_hub` CLI. 
@@ -27,11 +27,11 @@ pip install huggingface_hub
 
 2. Run the following command from the root of this repository to download everything into the `coating_dataset_generator` directory:
 ```bash
-huggingface-cli download <ANONYMIZED_LINK> --local-dir coating_dataset_generator --repo-type dataset
+huggingface-cli download coatfusion/coat-fusion-assets-anonymous --local-dir coating_dataset_generator --repo-type dataset
 ```
 
 ### Manual Download
-If you prefer, you can visit [ANONYMIZED_LINK](#) and manually download the `.blend` file or specific directories (`Models/`, `HDRIs/`, etc.) and place them inside the `coating_dataset_generator/` directory.
+If you prefer, you can visit [coatfusion-assets](https://huggingface.co/datasets/coatfusion/coat-fusion-assets-anonymous) and manually download the `.blend` files or specific directories (`coating_dataset_generator/Models/`, `coating_dataset_generator/HDRIs/`, etc.) and place them inside the `coating_dataset_generator/` directory.
 
 ## Setup Instructions
 
